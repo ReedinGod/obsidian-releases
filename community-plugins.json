@@ -84404,5 +84404,12 @@
     "author": "ran0ns",
     "description": "Archive notes and folders out of the file explorer and browse them in their own sidebar panel. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "pijusran/obsidian-archive-panel"
+  },
+  {
+    "id": "rclone-lite-sync",
+    "name": "RClone Lite Sync",
+    "author": "ReedinGod",
+    "description": "Lightweight WebDAV and Google Drive sync plugin with whitelist/blacklist filtering, optional RClone Crypt E2EE, dry-run preview, and conflict protection.",
+    "repo": "ReedinGod/obsidian-rclone-lite-sync"
   }
 ]
